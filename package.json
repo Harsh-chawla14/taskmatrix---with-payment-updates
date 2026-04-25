@@ -2,11 +2,9 @@
   "name": "prodesk-capstone-taskmatrix",
   "version": "0.1.0",
   "private": true,
-
   "engines": {
-    "node": "18.x"
+    "node": "24.x"
   },
-
   "scripts": {
     "dev": "next dev",
     "build": "next build",
